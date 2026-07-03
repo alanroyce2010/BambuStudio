@@ -3,6 +3,7 @@ Build.bat
 /build/
 /build2022/
 deps/build
+/BambuStudio_dep/
 MYMETA.json
 MYMETA.yml
 _build

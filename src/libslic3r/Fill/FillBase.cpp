@@ -25,7 +25,7 @@
 #include "FillConcentricInternal.hpp"
 #include "FillCrossHatch.hpp"
 #include "FillFloatingConcentric.hpp"
-
+#include "FillOrigami.hpp"
 // #define INFILL_DEBUG_OUTPUT
 
 namespace Slic3r {
@@ -62,6 +62,7 @@ Fill* Fill::new_from_type(const InfillPattern type)
     case ipFloatingConcentric:  return new FillFloatingConcentric();
     case ipLockedZag:           return new FillLockedZag();
     case ip2DLattice:           return new Fill2DLattice();
+    case ipOrigami:             return new FillOrigami();
     default: throw Slic3r::InvalidArgument("unknown type");
     }
 }
